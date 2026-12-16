@@ -1,0 +1,36 @@
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Model cache
+hf_cache/
+cache/
+chroma_db/
+
+# Generated audio
+*.mp3
+*.wav
+outputs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local recordings and temporary files
+*.m4a
+tempCodeRunnerFile.py
+
+# Python environment and secrets
+.env.*
+!.env.example
+.streamlit/secrets.toml

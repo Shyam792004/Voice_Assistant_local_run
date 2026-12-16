@@ -1,0 +1,7 @@
+streamlit
+soundfile
+numpy
+requests
+python-dotenv
+transformers
+torch
